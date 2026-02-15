@@ -1,0 +1,177 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family:'Times New Roman', Times, serif;
+     background-color:#d7ccbb ;  
+      background-image: url("https://i.pinimg.com/736x/e1/60/b5/e160b526e7da050549475346f513bd51.jpg");
+     background-size: cover;  
+}
+
+.logo img{
+    height: 100px;
+    width: 120px;
+    border-radius: 50%;
+}
+hr{
+    height: 10px;
+    background:linear-gradient( #3a2b20, #b39977) 
+
+}
+/* PARTIE HEADER */
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 17%; 
+    margin-top: 20px;
+    background-color: #1d0801;
+}
+ul{
+    display: flex;
+    gap: 10px;
+    list-style: none;
+}
+li a{
+    font-size: 15px;
+    text-decoration: none;
+    color: rgb(70, 42, 6);
+    background-color:rgb(253, 225, 166);
+    padding: 5px;
+    border-radius: 10px;
+}
+li a:hover{
+    background-color: rgb(70, 42, 6);
+    color:rgb(253, 225, 166);
+}
+/* fin header */
+
+/* PARTIE A PROPOS */
+.container img{
+     height: 250px;
+    width: 250px;
+    border-radius: 30px;
+}
+.fleche::before{
+    font-weight: bold;
+    font-size: 10px ;
+}
+.container {
+    display: flex;
+    justify-content:center ;
+    align-items: center;
+    gap: 10%;
+   
+}
+.container p{
+    font-size: 20px;
+}
+section h1, h3{
+    text-align: center;
+    text-decoration: underline;
+    font-family: 'algerian';
+     background: linear-gradient(to bottom, #411506, #7b604b); /*couleur de fond degradé */
+     -webkit-background-clip: text; /*coupe le fond a la forme du texte */
+    -webkit-text-fill-color: transparent;/* rends le texte transparent pour voir le fond  */
+    text-shadow: 2px 4px 8px;
+
+}
+.texte{
+     color:  #363433;
+     font-weight: bold ;
+     font-family:'playfair display',serif;
+     font-style: italic;
+      
+}
+/* FIN PARTIE A PROPOS */
+
+/* PARTIE COMPETENCES */
+.item{
+    display: flex;
+    margin-bottom: 10px;
+}
+.max{
+    width: 200px;
+    background-color: grey;
+    height:20px;
+    border-radius: 10px;
+}
+.valeur{
+    width: 95%;
+    height:20px;
+    background-color:coral ;
+    border-radius: 10px;
+}
+.valeur1{
+    width: 60%;
+    height:20px;
+     background-color:rgb(65, 21, 6) ; 
+    border-radius: 10px;
+}
+.valeur2{
+    width: 75%;
+    height:20px;
+   background-color:rgb(4, 6, 75) ;
+    border-radius: 10px;
+}
+/* FIN PARTIE COMPETENCES */
+
+/* PARTIE CONTACT */
+.contact{
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    place-items: center;
+
+}
+.formulaire{
+    gap: 30px;
+    margin-bottom: 100px;
+    
+}
+.item span{
+    margin-bottom: 20px;
+}
+input{
+    border-radius: 5px;
+    border: none;
+    color: black;
+    background-color: #e0c9bc;
+}
+.insta{
+    display: flex;
+    align-items: center;
+    gap: 1%;
+}
+.facebook{
+    display: flex;
+    align-items: center;
+    gap: 1%;
+}
+.whatsapp{
+    display: flex;
+    align-items: center;
+    gap: 1%;
+}
+fieldset{
+    background-color: #b39977;
+    background-image:url('https://i.pinimg.com/736x/6f/20/60/6f206058868fa37640a783b5e0c2168f.jpg');
+    border-radius: 20px;
+    border: none;
+}
+.bouton{
+    margin-top: 17px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    border-radius: 10px;
+    
+}
+.envoyer{
+    color: white;
+    background-color: green;
+}
+.annuler{
+    color: white;
+    background-color: red;
+}
+ 
